@@ -1,7 +1,7 @@
 # Buku Tamu Kampus
 
 ## Identitas
-Nama dan NIM: **(isi identitas Anda)**
+Nama dan NIM: **(Gempar Herlanggga Irawan_A12.2025.07360)**
 Tema: Buku Tamu (kasus: Buku Tamu Rani)
 
 ## Tujuan dan batas
