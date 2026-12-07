@@ -62,16 +62,10 @@ W12-07	Email 120 dan 121 karakter	........	L / G
 W12-08	Pesan <b>Halo</b>	........	L / G
 Pemulihan	novalidate dihapus; maxlength 80/120/500 dan required kembali; satu kiriman normal diulang	........	L / G
 
-Bukti: satu tangkapan layar hasil normal, satu kegagalan server (status 422 di Network), dan catatan kasus batas. Simpan di folder bukti/.
-
-Perbaikan
-
-Gejala: ........ Penyebab: ........ Pemeriksaan: ........ Perubahan: ........ Uji ulang: ........
-
-Hubungan name, POST, validasi, dan encoding
-
 name pada form menentukan kunci $_POST; id hanya untuk label. PHP membaca nilai, menolak bila bukan teks (400), lalu trim. Validasi memakai mb_strlen dan filter_var; bila $errors berisi anggota, status 422 dan daftar perbaikan tampil, jika kosong respons sukses tampil. htmlspecialchars memastikan input mirip HTML tampil sebagai teks.
 
 Luaran akhir
 
-Tautan repository: (isi tautan) Tautan video (maksimal 3 menit): (isi tautan)
+Tautan repository: https://github.com/gemparherlangga/buku-tamu
+
+Tautan video (maksimal 3 menit): 

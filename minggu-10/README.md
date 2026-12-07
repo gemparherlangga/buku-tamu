@@ -35,10 +35,6 @@ Jejak W10-03
 
 Nilai $status ialah "tutup". Perbandingan === "aktif" bernilai false, sehingga cabang else dijalankan. Angka 3 berasal dari variabel $jumlah yang dikeluarkan ke paragraf lain, jadi dua hasil itu mempunyai penyebab berbeda.
 
-Perbaikan
-
-Aktivitas diagnosis (titik koma dihapus sementara): Gejala: ........ Penyebab: ........ Pemulihan dan uji ulang: ........
-
-Alasan teknis (jawaban checkpoint)
+Alasan teknis 
 
 PHP dijalankan oleh server (Apache), bukan browser. Browser hanya menerima HTML hasilnya, sehingga View Page Source tidak memperlihatkan kode PHP. proses.php sementara belum menampilkan isian karena belum ada kode yang membaca $_POST, walaupun alamat tujuan sudah benar.

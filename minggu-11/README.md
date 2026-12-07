@@ -42,10 +42,6 @@ Catatan: W11-04 hanya percobaan sementara. name="nama" pada index.php harus dipu
 
 Bukti yang perlu disertakan: hasil normal dan hasil literal <b>Halo</b> (tangkapan layar).
 
-Perbaikan
-
-Gejala: ........ Penyebab: ........ Perubahan: ........ Uji ulang: ........
-
-Alasan teknis (jawaban checkpoint)
+Alasan teknis 
 
 id bukan kunci kiriman; PHP membaca nilai dari atribut name. Operator ?? memberi nilai cadangan "" bila kunci tidak dikirim. trim hanya membuang spasi tepi, sedangkan htmlspecialchars mengubah karakter khusus HTML agar tampil sebagai teks, jadi trim tidak menggantikan encoding. Pada versi ini nama kosong atau email salah masih diterima bila pemeriksaan browser dilewati, karena validasi baru ada di minggu 12.

@@ -67,6 +67,6 @@ name pada form menentukan kunci $_POST; id hanya menghubungkan label. PHP membac
 
 Luaran akhir
 
-Tautan repository: github.com/gemparherlangga/buku-tamu
+Tautan repository: https://github.com/gemparherlangga/buku-tamu
 
  Tautan video demo (maksimal 3 menit): 

@@ -39,12 +39,6 @@ W9-03	Klik label Nama, Email, Pesan	Fokus berpindah ke kendali yang sesuai	.....
 W9-04	Tab sampai tombol Kirim	Urutan fokus wajar dan terlihat	........	L / G
 W9-05	Viewport sekitar 360 piksel	Kendali muat tanpa gulir horizontal	........	L / G
 
-Bukti: satu tangkapan layar form (letakkan di folder bukti/).
-
-Perbaikan
-
-Gejala: ........ Penyebab: ........ Perubahan: ........ Uji ulang: ........
-
-Alasan teknis (jawaban checkpoint)
+Alasan teknis 
 
 Kotak input yang terlihat belum tentu terkirim. Kunci kiriman mengikuti atribut name, sedangkan id hanya menghubungkan label dan elemen pada DOM.
